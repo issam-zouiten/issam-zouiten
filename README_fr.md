@@ -241,21 +241,6 @@ Socle API, authentification, facturation et traitements asynchrones alimentant l
 
 ---
 
-## 📊 Activité GitHub
-
-<div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=issam-zouiten&locale=fr&show_icons=true&hide_border=true&title_color=38BDF8&text_color=94A3B8&icon_color=34D399&bg_color=0B1120&border_radius=12" alt="Statistiques GitHub" />
-  <img height="155" src="https://github-readme-streak-stats.herokuapp.com/?user=issam-zouiten&locale=fr&hide_border=true&stroke=1E293B&background=0B1120&ring=38BDF8&fire=34D399&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC&border_radius=12" alt="Série GitHub" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=issam-zouiten&locale=fr&layout=compact&hide_border=true&title_color=38BDF8&text_color=94A3B8&bg_color=0B1120&border_radius=12" alt="Langages principaux" />
-</div>
-
----
-
 ## 🤝 Échangeons & Construisons
 
 <div align="center">
